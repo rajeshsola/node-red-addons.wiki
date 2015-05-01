@@ -17,6 +17,4 @@ This repository provides a set of nodes to work with Node-RED(http://nodered.org
    #nodes for bulk transfer are under development
 
 3.ADK Initialization
-
-   To initialize any hardware with USB host capabilities as Android Accessory Development Kit(ADK) based on Android Open Accessory(AOA) protocol.
-
+   To Initialize an android gadget in Android Open Accessory(AOA) mode to communicate with a machine having USB Host capabilities and powered with embedded linux as Android Accessory Development Kit(ADK)
