@@ -13,9 +13,12 @@ This repository provides a set of nodes to work with Node-RED(http://nodered.org
    usbscan  - scans for all the attached usb devices
 
    usbenum  - enumerate single usb device 
+   
+   bulkin   - node to capture data from usb device and outputs as msg.payload
+              (lookup of interface,endpoints is pending,manual entry required at present)
+   (bulkout  is under development)
 
-   #nodes for bulk transfer are under development
 
 3.ADK Initialization
 
-   To Initialize an android gadget in Android Open Accessory(AOA) mode to communicate with a machine having USB Host capabilities and powered with embedded linux as Android Accessory Development Kit(ADK)
+   To Initialize an android gadget in Android Open Accessory(AOA) mode to communicate with a machine having USB Host capabilities and powered with embedded linux as Android Accessory Development Kit(ADK) with the help of node adkinit
